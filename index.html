@@ -1,260 +1,464 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Shrinivas Gurunath Alageri - Principal Systems Architect & Global Lead">
-    <meta name="author" content="Shrinivas Alageri">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shrinivas Gurunath Alageri | Senior Architect, ALM/PLM and AI Automation</title>
+  <meta name="description" content="Software architect with 25 years of experience in ALM/PLM platforms, workflow automation and enterprise engineering.">
+  <style>
+    :root {
+      --bg-base: #08090a;
+      --bg-surface: #101114;
+      --bg-elevated: #16181d;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-glow: rgba(255, 255, 255, 0.22);
+      --text-primary: #f7f8f8;
+      --text-secondary: #8a8f98;
+      --accent: #5e6ad2;
+      --accent-soft: rgba(94, 106, 210, 0.16);
+      --status-green: #27ae60;
+    }
 
-    <title>Shrinivas Gurunath Alageri | Principal Systems Architect</title>
-    <link rel="shortcut icon" href="img/a-icon.ico" />
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    <!-- Core CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css" type="text/css">
-    <link rel="stylesheet" href="css/animate.min.css" type="text/css">
-    <link rel="stylesheet" href="css/creative.css" type="text/css">
+    html {
+      scroll-behavior: smooth;
+    }
 
-    <!-- Universal Titan Styling -->
-    <style>
-        .enterprise-dark { background-color: #0b0f19; color: #f3f4f6; padding: 100px 0; }
-        .arch-container { background: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 2.5rem; margin-top: 30px; }
-        .node-card { background: #0b0f19; border: 1px solid #1f2937; padding: 1.5rem; border-radius: 6px; cursor: pointer; transition: all 0.3s; text-align: left; margin-bottom: 15px; }
-        .node-card.active, .node-card:hover { border-color: #06b6d4; box-shadow: 0 0 20px rgba(6, 182, 212, 0.2); }
-        .node-title { font-weight: 700; color: #06b6d4; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 1px; }
-        .arch-display { background: #000; border: 1px solid #1f2937; padding: 2rem; border-radius: 6px; font-family: 'Courier New', monospace; color: #10b981; min-height: 160px; text-align: left; line-height: 1.6; font-size: 1.1em; }
-        .matrix-card { background: #111827; border: 1px solid #1f2937; padding: 2.5rem; border-radius: 8px; margin-bottom: 25px; text-align: left; transition: 0.3s; }
-        .matrix-card:hover { border-color: #f05f40; }
-        .matrix-card h3 { color: #fff; font-size: 1.5em; margin-top: 0; font-weight: 700; }
-        .stat-highlight { color: #06b6d4; font-weight: 700; border-top: 1px solid #1f2937; padding-top: 15px; margin-top: 15px; display: block; font-family: monospace; }
-        .tag { background: #111827; border: 1px solid #1f2937; padding: 0.6rem 1.2rem; border-radius: 4px; font-family: monospace; font-size: 0.9rem; color: #06b6d4; display: inline-block; margin: 5px; }
-        .foundation-box { border-left: 4px solid #f05f40; padding: 25px; margin-bottom: 25px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
-        .img-profile { border: 6px solid rgba(255,255,255,0.3); width: 200px; margin: 0 auto 30px; filter: grayscale(20%); }
-        header { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/header.jpg'); }
-    </style>
+    body {
+      background-color: var(--bg-base);
+      background-image: radial-gradient(ellipse 80% 45% at 50% -10%, var(--accent-soft), transparent);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
 
-    <!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8, 9, 10, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 96px 0 80px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 48px;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--status-green);
+      box-shadow: 0 0 8px var(--status-green);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+      margin-bottom: 18px;
+      background: linear-gradient(180deg, #ffffff 0%, #9ea4b0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      color: var(--text-primary);
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      margin-bottom: 14px;
+    }
+
+    .hero-desc {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+      margin-bottom: 32px;
+      max-width: 58ch;
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--text-primary);
+      color: var(--bg-base);
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-glow);
+    }
+
+    .portrait-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .portrait {
+      width: 100%;
+      max-width: 280px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .section-lead {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      max-width: 68ch;
+      margin-bottom: 36px;
+    }
+
+    .section-lead strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* Grid & Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 28px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-2px);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .metric-pill {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    /* Terminal Readout */
+    .terminal {
+      background: #0b0c0e;
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 24px;
+      margin: 28px 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      color: #c5cad3;
+      line-height: 1.75;
+    }
+
+    .terminal-header {
+      display: flex;
+      gap: 7px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .terminal-prompt {
+      color: var(--accent);
+    }
+
+    /* Skill Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .tag {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+    }
+
+    /* Timeline / Milestones */
+    .milestone-meta {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 80px 0 60px;
+      text-align: center;
+    }
+
+    footer h2 {
+      max-width: 640px;
+      margin: 0 auto 16px;
+    }
+
+    footer p {
+      color: var(--text-secondary);
+      max-width: 560px;
+      margin: 0 auto 32px;
+    }
+
+    .copyright {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 780px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 64px 0;
+      }
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .cta-group {
+        justify-content: center;
+      }
+      .portrait-wrap {
+        order: -1;
+      }
+    }
+    .hero { grid-template-columns: 1fr; }
+    .section-eyebrow, .terminal-prompt { color: #8b95e8; }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
+    .stack { display: grid; gap: 20px; }
+  </style>
 </head>
-
-<body id="page-top">
-
-    <nav id="mainNav" class="navbar navbar-default navbar-fixed-top">
-        <div class="container-fluid">
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand page-scroll" href="#page-top">Shrinivas Alageri</a>
-            </div>
-
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li><a class="page-scroll" href="#about">Philosophy</a></li>
-                    <li><a class="page-scroll" href="#transformation">Autonomous Intelligence</a></li>
-                    <li><a class="page-scroll" href="#milestones">Career History</a></li>
-                    <li><a class="page-scroll" href="#foundations">Foundations</a></li>
-                    <li><a class="page-scroll" href="resume/ShrinivasAlageri_Resume.pdf" target="_blank">Resume</a></li>
-                    <li><a class="page-scroll" href="#contact">Connect</a></li>
-                </ul>
-            </div>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="brand">Shrinivas Alageri</a>
+        <div class="nav-links">
+          <a href="#overview">Overview</a>
+          <a href="#focus">Focus Areas</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+          <a href="resume/ShrinivasAlageri_Resume.pdf">Resume</a>
         </div>
-    </nav>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <div class="header-content">
-            <div class="header-content-inner">
-                <h1 id="homeHeading">SHRINIVAS GURUNATH ALAGERI</h1>
-                <hr>
-                <p>Principal Systems Architect | 25 Years of Zero-Downtime Delivery</p>
-                <p style="font-weight: 300; font-size: 1.2em;">Mastering Complexity across AI, Quant, Space, & Cyber-Physical Frontiers</p>
-                <a href="#transformation" class="btn btn-primary btn-xl page-scroll">Explore Architecture</a>
-            </div>
+  <main class="container">
+    <div class="hero" id="overview">
+      <div>
+        <div class="badge"><span>Senior Architect &amp; Global Delivery Lead · ALM/PLM &amp; AI Automation</span></div>
+        <h1>Shrinivas Gurunath Alageri</h1>
+        <p class="hero-subtitle">Software architect with 25 years of experience building stable enterprise platforms and automating complex engineering workflows.</p>
+        <p class="hero-desc">Hands-on across Windchill RV&amp;S, SAP, SharePoint and Python/LangChain integrations, keeping engineering systems reliable while removing slow, manual work. International delivery experience across Switzerland, the USA, France and Singapore.</p>
+        <div class="cta-group">
+          <a href="#experience" class="btn-primary">View Experience</a>
+          <a href="#contact" class="btn-secondary">Get in Touch</a>
         </div>
-    </header>
+      </div>
+    </div>
 
-    <section class="bg-primary" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 text-center">
-                    <img src="img/Shrinivas.jpg" class="img-responsive img-circle img-profile" alt="Shrinivas Alageri">
-                    <h2 class="section-heading">The Final Escalation Authority</h2>
-                    <hr class="light">
-                    <p class="text-faded">I architect the engines of certainty. For 25 years, I have served as the technical bridge between legacy complexity and futuristic scale across <strong>HP, Polycom, and ITC Infotech</strong>.</p>
-                    <p class="text-faded">I am a <strong>'Day Zero' Architect</strong>. My expertise is built on Engineering Invariants—Deterministic Logic, Low-Latency Throughput, and High-Availability Resilience—enabling me to lead any mission-critical frontier, from Earth to Deep Space.</p>
-                </div>
-            </div>
-        </div>
+    <section id="focus">
+      <p class="section-eyebrow">What I do</p>
+      <h2>Focus Areas</h2>
+      <div class="grid-3">
+        <div class="card"><h3>ALM and PLM Platforms</h3><p>Hands-on architecture, upgrades and cross-system integration for PTC Windchill RV&amp;S, Aras PLM, IBM DOORS, ReqIF, OSLC and MBSE.</p></div>
+        <div class="card"><h3>Applied AI and Workflow Automation</h3><p>A Python and LangChain agent that shortens audit cycles, a Microsoft 365 glossary sync that removes manual publishing, alongside RAG and LLM orchestration workflows.</p></div>
+        <div class="card"><h3>Enterprise and Cloud Engineering</h3><p>Full-stack delivery across Java, Spring, Node.js, React, REST and GraphQL APIs, Docker, Kubernetes and Microsoft Azure.</p></div>
+      </div>
     </section>
 
-    <!-- SECTION: AUTONOMOUS INTELLIGENCE & SCALE -->
-    <section id="transformation" class="enterprise-dark">
-        <div class="container">
-            <div class="row text-center">
-                <div class="col-lg-12">
-                    <h2 class="section-heading">High-Scale Logic & Agentic AI</h2>
-                    <p style="color: #9ca3af;">Strategic Architecture for the Schindler 'One Integrity' Global Ecosystem</p>
-                    <hr class="light">
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-4">
-                    <div class="node-card active" onclick="showNode('agentic', event)">
-                        <div class="node-title">Agentic Transformation</div>
-                        <div class="node-desc">Autonomous LangChain agents eliminating systemic engineering toil.</div>
-                    </div>
-                    <div class="node-card" onclick="showNode('migration', event)">
-                        <div class="node-title">Digital Thread Strategy</div>
-                        <div class="node-desc">Spearheading the global RV&S-to-Codebeamer migration roadmap.</div>
-                    </div>
-                    <div class="node-card" onclick="showNode('sync', event)">
-                        <div class="node-title">Protocol Orchestration</div>
-                        <div class="node-desc">Real-time RV&S-to-M365 synchronization for 200+ global stakeholders.</div>
-                    </div>
-                </div>
-                <div class="col-lg-8">
-                    <div class="arch-display" id="archConsole">
-                        > Initializing Agentic AI Engine...<br>
-                        > System: Python 3.13 / LangChain / RAG / LLM Orchestration<br>
-                        > Metric: 64% P95 latency reduction achieved; 60% reduction in audit cycle time.
-                    </div>
-                </div>
-            </div>
-
-            <div class="row" style="margin-top: 50px;">
-                <div class="col-md-6">
-                    <div class="matrix-card">
-                        <h3>$1B+ Revenue Governance</h3>
-                        <p>Architecting the digital thread for complex 25-step global workflows. Enforcing rigid transactional integrity between SAP and ALM/PLM hubs.</p>
-                        <span class="stat-highlight">6+ Years Zero Unplanned Downtime</span>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="matrix-card">
-                        <h3>Cyber-Physical Security</h3>
-                        <p>Remediating CWE-level vulnerabilities (CWE-522/209) and hardening mission-critical endpoints in coordination with Microsoft Defender.</p>
-                        <span class="stat-highlight">100% Security Compliance Achieved</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row text-center" style="margin-top: 40px;">
-                <div class="col-lg-12">
-                    <div class="tag">Deterministic Logic</div><div class="tag">Agentic AI</div><div class="tag">Distributed Systems</div><div class="tag">Kubernetes</div><div class="tag">Java/Spring</div><div class="tag">Azure AI</div>
-                </div>
-            </div>
-        </div>
+    <section id="experience">
+      <p class="section-eyebrow">Where I have worked</p>
+      <h2>Selected Experience</h2>
+      <div class="stack">
+        <div class="card"><p class="milestone-meta">2018 – Present</p><h3>Senior Architect &amp; Global Delivery Lead, ITC Infotech</h3><p>Hands-on individual contributor on a global manufacturing client's RV&amp;S, SAP and SharePoint platform. Built an AI attachment reconciliation agent, automated Microsoft 365 glossary publishing and delivered presales architectures.</p></div>
+        <div class="card"><p class="milestone-meta">2017 – 2018</p><h3>Freelance Solutions Architect</h3><p>Built a multi-tenant event planning SaaS product using GraphQL and serverless services, plus executive KPI dashboards in Angular and Tableau.</p></div>
+        <div class="card"><p class="milestone-meta">2011 – 2017</p><h3>Lead Software Developer, Polycom</h3><p>Established React and Redux as the frontend standard, including a U.S. defense deployment. Built a layout engine for up to 28 HD endpoints and led embedded escalation triage.</p></div>
+        <div class="card"><p class="milestone-meta">2003 – 2011</p><h3>Software Specialist and Senior Software Engineer, Hewlett-Packard</h3><p>Built network access control for video endpoints, test automation frameworks and digital pen form processing workflows.</p></div>
+      </div>
     </section>
 
-    <!-- SECTION: CAREER HISTORY -->
-    <section id="milestones">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Strategic Milestones</h2>
-                    <hr class="primary">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x fa-video-camera text-primary wow bounceIn"></i>
-                        <h3>Polycom</h3>
-                        <p class="text-muted">Lead Software Developer. Optimized concurrent signal fusion engines for 28 HD endpoints. Instituted React/Redux as the enterprise standard for Defense deployments.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x fa-gears text-primary wow bounceIn" data-wow-delay=".1s"></i>
-                        <h3>Hewlett-Packard</h3>
-                        <p class="text-muted">Technical Lead for Halo Telepresence. Developed NAC security solutions remotely securing global endpoints via JNDI, OpenLDAP, and RADIUS.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center">
-                    <div class="service-box">
-                        <i class="fa fa-4x fa-rocket text-primary wow bounceIn" data-wow-delay=".2s"></i>
-                        <h3>Independent</h3>
-                        <p class="text-muted">Solutions Architect. Delivered GraphQL-based serverless multi-tenant platforms and real-time C-Suite KPI dashboards for Fortune 500 leaders.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="education">
+      <h2>Education and Certifications</h2>
+      <p class="section-lead">B.E. in Electronics and Communication, Karnatak University, Dharwad, 1999<br>Microsoft Azure AI Fundamentals (AI-900) | Certified ScrumMaster (CSM) | PTC Windchill RV&amp;S Mastery | Aras PLM Practitioner</p>
     </section>
+  </main>
 
-    <!-- SECTION: DEEP TECH FOUNDATIONS -->
-    <section id="foundations" class="bg-light">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Engineering Foundations</h2>
-                    <p class="text-muted">Deep-Tech Origins (2000 - 2006)</p>
-                    <hr class="primary">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="foundation-box">
-                        <h4>Protocol Engineering (Capsilon/R Systems)</h4>
-                        <p>Developed SMTP gateways and CMS/SOAP clients for high-frequency fax broadcast. Built transactional e-commerce modules for ABN Amro.</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="foundation-box">
-                        <h4>Systemic Logic (WebOpac/Indus)</h4>
-                        <p>Architected multilingual Unicode Library Management systems and solved complex data format conversions for legacy migrations.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION: CONTACT -->
-    <section id="contact" class="bg-dark">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-lg-offset-2 text-center">
-                    <h2 class="section-heading">The Trillion-Year Partnership</h2>
-                    <hr class="primary">
-                    <p>I am a domain-agnostic architect of high-stakes logic. Whether your mission is on the cloud, on the trading floor, or in deep space—let's build the engine of certainty.</p>
-                </div>
-                <div class="col-lg-12 text-center">
-                    <a href="https://github.com/salageri" class="fa fa-github fa-3x wow bounceIn" style="margin:20px"></a>
-                    <a href="https://linkedin.com/in/shrinivasalageri" class="fa fa-linkedin fa-3x wow bounceIn" style="margin:20px" data-wow-delay=".1s"></a>
-                    <a href="mailto:salageri@gmail.com" class="fa fa-envelope-o fa-3x wow bounceIn" style="margin:20px" data-wow-delay=".2s"></a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Core Scripts -->
-    <script src="js/jquery.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.easing.min.js"></script>
-    <script src="js/wow.min.js"></script>
-    <script src="js/creative.js"></script>
-
-    <!-- Architecture Console Logic -->
-    <script>
-        function showNode(type, event) {
-            document.querySelectorAll('.node-card').forEach(card => card.classList.remove('active'));
-            event.currentTarget.classList.add('active');
-            const consoleObj = document.getElementById('archConsole');
-            
-            if(type === 'agentic') {
-                consoleObj.innerHTML = "> Initializing Agentic AI Engine...<br>> System: Python 3.13 / LangChain / RAG<br>> Result: 64% P95 latency reduction achieved; 60% reduction in audit cycle time.";
-            } else if(type === 'migration') {
-                consoleObj.innerHTML = "> Executing 2026 Strategy Roadmap...<br>> Target: Windchill RV&S to Codebeamer Transition<br>> Status: Deployment of evaluation sandboxes and glossary pilots successful.";
-            } else if(type === 'sync') {
-                consoleObj.innerHTML = "> Sync Engine Status: Online<br>> Logic: Automated RV&S-to-M365 Central Glossary synchronization<br>> Impact: Eliminated 3-day manual publishing cycle for 200+ global stakeholders.";
-            }
-        }
-    </script>
+  <footer class="container" id="contact">
+    <h2>Get in Touch</h2>
+    <p>For architecture and engineering roles, write to me or connect online.</p>
+    <div class="cta-group" style="justify-content:center">
+      <a href="mailto:salageri@gmail.com" class="btn-primary">Email</a>
+      <a href="https://linkedin.com/in/shrinivasalageri" class="btn-secondary">LinkedIn</a>
+      <a href="https://github.com/salageri" class="btn-secondary">GitHub</a>
+    </div>
+    <div class="copyright">© 2026 Shrinivas Gurunath Alageri</div>
+  </footer>
 </body>
 </html>
